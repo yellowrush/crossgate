@@ -23,7 +23,7 @@
     "crossgate-pet-calc": "^1.0.2",
     "pagefind": "^1.6.0",
     "string-width": "^5.1.0",
-    "vite-plugin-pwa": "^1.3.0",
+    "vite-plugin-pwa": "^2.0.0",
     "vue": "^3.5.40",
     "workbox-build": "^7.4.1"
   }
