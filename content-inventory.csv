@@ -1,0 +1,20 @@
+# Content Inventory Spreadsheet
+
+| Content ID | Title         | Type     | Labels          | Status  |
+|------------|--------------|----------|-----------------|---------|
+| 001        | Welcome Page | Page     | Home, Main      | Complete|
+| 002        | About        | Section  | Info, Overview  | In Progress|
+| 003        | Contact      | Form     | Support, Contact| To Do   |
+
+## Inventory Guidelines
+1. Use 5-digit numeric IDs for all content items
+2. Label with 2-4 keyword tags separated by commas
+3. Status: Complete/In Progress/To Do
+4. Type: Page/Section/Form/Asset
+
+## Next Steps
+- Update spreadsheet with all existing content
+- Add new items as they're created
+- Maintain inventory throughout development
+
+Spreadsheet format: CSV or Excel (recommended)
