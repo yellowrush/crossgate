@@ -1,0 +1,29 @@
+# Pixel Font Implementation
+
+## Font Selection
+- **Font**: Press Start 2P (retro pixel font)
+- **Source**: https://www.fontsquirrel.com/fonts/press-start-2p
+
+## Implementation Steps
+1. Create `fonts/` directory in project root
+2. Add `press-start-2p.ttf` font file
+3. Update `src/assets/styles.css` with font-face definition
+4. Apply font to all UI components
+
+## CSS Configuration
+```css
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Press Start 2P'), url('/fonts/press-start-2p.ttf') format('truetype');
+}
+
+body {
+  font-family: 'Press Start 2P', monospace;
+}
+```
+
+## Next Steps
+- Verify font rendering across all UI components
+- Update content inventory spreadsheet with font implementation
